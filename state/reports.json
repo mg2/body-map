@@ -1,5 +1,28 @@
 [
  {
+  "id": "sync-1798108549947",
+  "path": "/api/admin/sync",
+  "at": "2026-12-24T10:35:49.947Z",
+  "ok": true,
+  "status": 200,
+  "result": {
+   "runId": 22,
+   "status": "successful",
+   "scanned": 150,
+   "added": 1,
+   "updated": 0,
+   "skipped": 149,
+   "autoMapped": 0,
+   "awaitingReview": 0,
+   "ignored": 61,
+   "apiRequests": 6,
+   "errors": [],
+   "startedAt": "2026-12-24T10:35:48.769Z",
+   "finishedAt": "2026-12-24T10:35:49.944Z",
+   "dryRun": false
+  }
+ },
+ {
   "id": "sync-1797935115317",
   "path": "/api/admin/sync",
   "at": "2026-12-22T10:25:15.317Z",
